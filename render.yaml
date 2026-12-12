@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: unipile-mcp-relay
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: PROXY_SECRET
+        generateValue: true
+      - key: UNIPILE_API_KEY
+        sync: false
+      - key: UNIPILE_BRANCH
+        value: v2.0

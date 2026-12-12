@@ -1,0 +1,13 @@
+{
+  "name": "unipile-mcp-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private relay that adds Unipile's X-API-KEY header so a Claude custom connector can reach Unipile's hosted MCP server.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
